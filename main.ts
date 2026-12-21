@@ -8,4 +8,5 @@ const line =
   "OK. Also check your tire pressure, call your mother, and whoever set the thermostat to 72 owes me an apology. — Dad";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
-// Revision 2026-12-20 evening: thermostat apology line, 115 characters, final.
+// Revision 2026-12-20 evening: thermostat apology line, 115 characters.
+// Second pass: kept tire pressure before the thermostat punchline, final.
